@@ -10,4 +10,4 @@ Some ideas and goals are:
  * monitor geth
  * come up with a simple Dapp  
 
-[Notes](#notes) from evolution phase
+[Notes](notes) from evolution phase
