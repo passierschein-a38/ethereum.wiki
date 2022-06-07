@@ -9,3 +9,5 @@ Some ideas and goals are:
  * setup geth as a daemon
  * monitor geth
  * come up with a simple Dapp  
+
+Notes from evolution phase:
